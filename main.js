@@ -1,6 +1,7 @@
 (function() {
     'use strict';
-    var apiKey = "api-key-here";
+    var apiKey = "85b62573ce512b
+        ";
     var regionNames = new Intl.DisplayNames(['en'], { type: 'region' });
 
     var addMessage = async (html) => {
